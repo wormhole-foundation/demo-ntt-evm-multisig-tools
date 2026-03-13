@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Only update Wormhole dependencies
+    allow:
+      - dependency-name: "@wormhole-foundation/*"
+    # Group NTT packages together (released together)
+    groups:
+      wormhole-ntt:
+        patterns:
+          - "@wormhole-foundation/sdk-*-ntt"

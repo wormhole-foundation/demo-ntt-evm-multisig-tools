@@ -1,0 +1,28 @@
+{
+  "name": "demo-ntt-evm-multisig-tools",
+  "version": "0.1.0",
+  "description": "Safe multisig transaction builder tools for Wormhole NTT management on EVM chains",
+  "scripts": {
+    "extend-to-evm-chain": "tsx src/scripts/extendToEvmChain.ts",
+    "extend-to-svm-chain": "tsx src/scripts/extendToSvmChain.ts",
+    "set-rate-limits": "tsx src/scripts/setRateLimits.ts",
+    "pause": "tsx src/scripts/pause.ts",
+    "transfer-ownership": "tsx src/scripts/transferOwnership.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@wormhole-foundation/sdk": "4.13.1",
+    "@wormhole-foundation/sdk-evm-ntt": "4.0.16",
+    "bs58": "6.0.0",
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^22.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "tsx": "4.21.0",
+    "typescript": "^5.5.4"
+  }
+}

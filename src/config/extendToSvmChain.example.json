@@ -1,0 +1,20 @@
+{
+  "network": "Testnet",
+  "evmChain": {
+    "name": "Ethereum Sepolia",
+    "rpcUrl": "https://ethereum-sepolia-rpc.publicnode.com",
+    "wormholeChain": "Sepolia",
+    "evmChainId": "11155111",
+    "safeAddress": "0xYOUR_SAFE_ADDRESS",
+    "nttManager": "0xYOUR_NTT_MANAGER_ADDRESS",
+    "wormholeTransceiver": "0xYOUR_WORMHOLE_TRANSCEIVER_ADDRESS",
+    "inboundLimit": "1000000000000000000000"
+  },
+  "svmChain": {
+    "name": "Solana",
+    "wormholeChain": "Solana",
+    "nttManager": "YOUR_SOLANA_NTT_MANAGER_PROGRAM_ID",
+    "wormholeTransceiver": "YOUR_SOLANA_WORMHOLE_TRANSCEIVER_ADDRESS",
+    "tokenDecimals": 9
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "network": "Testnet",
+  "existingChain": {
+    "name": "Ethereum Sepolia",
+    "rpcUrl": "https://ethereum-sepolia-rpc.publicnode.com",
+    "wormholeChain": "Sepolia",
+    "evmChainId": "11155111",
+    "safeAddress": "0xYOUR_SAFE_ADDRESS",
+    "nttManager": "0xYOUR_NTT_MANAGER_ADDRESS",
+    "wormholeTransceiver": "0xYOUR_WORMHOLE_TRANSCEIVER_ADDRESS",
+    "tokenDecimals": 18,
+    "inboundLimit": "1000000000000000000000"
+  },
+  "newChain": {
+    "name": "Base Sepolia",
+    "rpcUrl": "https://sepolia.base.org",
+    "wormholeChain": "BaseSepolia",
+    "evmChainId": "84532",
+    "safeAddress": "0xYOUR_SAFE_ADDRESS",
+    "nttManager": "0xYOUR_NTT_MANAGER_ADDRESS",
+    "wormholeTransceiver": "0xYOUR_WORMHOLE_TRANSCEIVER_ADDRESS",
+    "tokenDecimals": 18,
+    "inboundLimit": "1000000000000000000000"
+  }
+}
