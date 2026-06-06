@@ -4,6 +4,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
     # Only update Wormhole dependencies
     allow:
       - dependency-name: "@wormhole-foundation/*"
